@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "Arcade vehicle survival prototype with modular toy vehicles",
+  "Modules": [
+    {"Name":"CrashEscape","Type":"Runtime","LoadingPhase":"Default"},
+    {"Name":"CrashEscapeBonnetTools","Type":"Editor","LoadingPhase":"PostEngineInit"}
+  ],
+  "Plugins": [{"Name":"ProceduralVegetationEditor","Enabled":true},{"Name":"OnlineSubsystemSteam","Enabled":true},{"Name":"SteamSockets","Enabled":true,"PlatformAllowList":["Win64"]},{"Name":"PythonScriptPlugin","Enabled":true},{"Name":"EditorScriptingUtilities","Enabled":true},{"Name":"ProceduralMeshComponent","Enabled":true},{"Name":"ChaosCloth","Enabled":false},{"Name":"Buoyancy","Enabled":false},{"Name":"Water","Enabled":true}]
+}
+

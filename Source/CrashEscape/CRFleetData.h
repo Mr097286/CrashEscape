@@ -1,0 +1,11 @@
+#pragma once
+#include "CRGame.h"
+namespace CRFleet { struct FModel { ECRVehicleKind Kind; const TCHAR* Path; FVector Extent; FVector Contacts[4]; }; inline const FModel Models[]={
+    {ECRVehicleKind::Rocket,TEXT("/Game/Vehicles/RocketVan/SM_RocketVan.SM_RocketVan"),FVector(210,123.49393367767334,75),{FVector(106.58483f,92.87689f,-74.75498f),FVector(106.28128f,-92.63580f,-74.88409f),FVector(-105.96225f,91.82920f,-75.00000f),FVector(-106.62576f,-93.93274f,-74.95321f)}},
+    {ECRVehicleKind::Hover,TEXT("/Game/Vehicles/FanHover/SM_FanHover.SM_FanHover"),FVector(210,144.4075107574463,75),{FVector(140.00000f,105.00000f,-75.00000f),FVector(140.00000f,-105.00000f,-75.00000f),FVector(-140.00000f,105.00000f,-75.00000f),FVector(-140.00000f,-105.00000f,-75.00000f)}},
+    {ECRVehicleKind::Shield,TEXT("/Game/Vehicles/ShieldTruck/SM_ShieldTruck.SM_ShieldTruck"),FVector(210,114.58486318588257,75),{FVector(135.59707f,88.08137f,-74.86103f),FVector(135.49851f,-88.50633f,-75.00000f),FVector(-89.44723f,89.91731f,-74.88599f),FVector(-89.02054f,-88.30964f,-74.92108f)}},
+    {ECRVehicleKind::Magnet,TEXT("/Game/Vehicles/MagnetTow/SM_MagnetTow.SM_MagnetTow"),FVector(210,88.17646503448486,75),{FVector(50.00227f,73.90820f,-75.00000f),FVector(51.27747f,-71.12251f,-74.87499f),FVector(-130.49828f,68.67666f,-74.91314f),FVector(-130.38238f,-69.21511f,-74.94830f)}},
+    {ECRVehicleKind::Nitro,TEXT("/Game/Vehicles/NitroBuggy/SM_NitroBuggy.SM_NitroBuggy"),FVector(210,120.82728147506714,75),{FVector(73.63024f,96.05159f,-74.31915f),FVector(72.67924f,-92.47430f,-75.00000f),FVector(-138.87359f,96.04139f,-74.45216f),FVector(-139.23050f,-94.43728f,-74.67792f)}},
+    {ECRVehicleKind::Ram,TEXT("/Game/Vehicles/RamDozer/SM_RamDozer.SM_RamDozer"),FVector(210,122.56556749343872,75),{FVector(101.37014f,75.34447f,-74.44466f),FVector(103.24944f,-74.17704f,-74.52923f),FVector(-171.67780f,100.28378f,-74.96647f),FVector(-168.36308f,-99.68166f,-75.00000f)}},
+    {ECRVehicleKind::Wing,TEXT("/Game/Vehicles/WingCoupe/SM_WingCoupe.SM_WingCoupe"),FVector(210,104.35806512832642,75),{FVector(114.21453f,86.59180f,-74.65339f),FVector(112.42133f,-88.17638f,-74.83592f),FVector(-117.43199f,86.84870f,-74.82330f),FVector(-138.84333f,-87.53577f,-75.00000f)}}
+}; inline const FModel* Find(ECRVehicleKind Kind){for(const auto& M:Models)if(M.Kind==Kind)return &M;return nullptr;} }
